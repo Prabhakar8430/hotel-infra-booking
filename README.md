@@ -113,7 +113,7 @@ A successful restore is confirmed when the printed row counts match what was
 seeded (150 `hotel_bookings` rows, plus however many `booking_events` were
 generated for them).
 
-## 5. Notes from implementation
+## 5. Notes from implementation 
 
 - Built and tested on Windows 10 using Git Bash; shell scripts use
   `#!/usr/bin/env bash` and `set -euo pipefail` for portability.
